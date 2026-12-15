@@ -1,6 +1,6 @@
 ---
 name: top8-graphic
-description: Make a Top 8 results graphic for a finished Smash Ultimate bracket using Top8er.com. Use when the user gives a start.gg event link and wants a top 8 / results graphic, or when the club-manager flow reaches the "results" step after a tournament.
+description: Make a Top 8 results graphic for a finished Smash Ultimate bracket using Top8er.com. Use when the user gives a start.gg event link and wants a top 8 / results graphic, or when the club-manager flow reaches the "results" step after a tournament. Also use when the user says what character or color alt a player uses ("X plays green Bowser"), to save it.
 ---
 
 # Top 8 graphic (Top8er)
@@ -30,9 +30,21 @@ built-in browser. Top8er reads start.gg itself, so no login or API token is need
      The top/bottom text fields are inside the **Options** panel, which starts
      collapsed: click its header first.
    Edit fields by triple-clicking the field and typing the new value.
+   - **Saved alts:** read `data/player-alts.json`. Match each player by gamer tag (no sponsor,
+     case-insensitive). If the loaded character matches a saved one, open that player's
+     **Color** dropdown and pick the saved color (option names come from
+     `[role=option]` innerText). start.gg never sends alts, so this is the only way they get set.
+     If the saved color isn't in the list, ask.
+   - If a character is **Random** and the player has saved characters, show them as a
+     suggestion ("saved: green Bowser") in the question below. Still ask; don't fill it in yourself.
 4. **Ask the user before going further** if there are problems: show the top 8 as a
-   table (place, name, character, handle) and ask for the missing characters.
-   Never guess a player's character.
+   table (place, name, character, alt, handle; mark alts that came from the saved list)
+   and ask for the missing characters. Never guess a player's character.
+   **Save what the user tells you.** When they give a character or alt ("X played pink Kirby"),
+   add or update that player in `data/player-alts.json`: Top8er's option name in `color`,
+   their words in `said_as`, today's date in `updated`. Say what you saved. If they say the
+   color is a one-off, don't save it. The user can also ask outside a graphic run to save,
+   change or remove an alt; just edit the file.
 5. Apply the club look from `club-profile.md` (Brand section). Every time:
    - **Social Username:** clear all 8 (no @ line on the graphic). Keep sponsor tags.
    - **Top Text:** `Best of the Nest #N`. Take N from the start.gg tournament name.

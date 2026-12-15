@@ -18,6 +18,11 @@ run on request, with a human approving anything public.
 | [`conflict-checker`](.claude/skills/conflict-checker/SKILL.md) | Scans a month for Ultimate tournaments within 25 miles of Rice, plus big (150+ entrant) Texas events, and recommends the clearest Saturday | start.gg GraphQL API ([`scripts/startgg_conflicts.py`](scripts/startgg_conflicts.py)) |
 | [`top8-graphic`](.claude/skills/top8-graphic/SKILL.md) | Turns a finished bracket into a branded Top 8 graphic, checks for missing character data, and asks instead of guessing | Browser automation on [Top8er](https://www.top8er.com) |
 | [`tournament-page`](.claude/skills/tournament-page/SKILL.md) | Builds the next tournament's start.gg page from a template: clones the last event, updates dates, fees and registration, and rewrites the page text. It stops before publishing. | Browser automation on start.gg + [page template](.claude/skills/tournament-page/page-template.md) |
+| [`discord-main`](.claude/skills/discord-main/SKILL.md) | Gathers a start.gg-checked fact sheet for announcements in the club's own server. A person writes and posts the announcement. | start.gg API + club profile |
+| [`discord-promo`](.claude/skills/discord-promo/SKILL.md) | Writes and posts ads in other communities' promo channels in three waves (2 weeks, 5 days, 1 day out). It respects each server's rules, logs every post, and stops at any warning. | Browser automation on Discord |
+
+Player character alts (which color each regular plays) are saved in
+[`data/player-alts.json`](data/player-alts.json), so Top 8 graphics fill them in automatically.
 
 Shared club settings (branding, venue, schedule, house rules) live in [`club-profile.md`](club-profile.md),
 so every skill produces output that matches the club.
@@ -42,5 +47,6 @@ so every skill produces output that matches the club.
 
 ## Roadmap
 
+- Waiting on real use: `discord-promo` needs the list of partner servers
 - `instagram-poster`: drafts captions in the club's voice and posts after approval
 - `club-manager` agent: runs the whole monthly cycle end to end

@@ -1,0 +1,15 @@
+{
+  "_about": "Saved character alts for Top 8 graphics. Key = gamer tag without sponsor (matched case-insensitively). Each entry lists characters the player has used, with the Top8er Color option name (e.g. Default, Black, Green). Update when the user says what someone played.",
+  "players": {
+    "PenguinPower62": {
+      "characters": [
+        { "character": "Bowser", "color": "Green", "said_as": "Green bowser", "updated": "2026-12-14" }
+      ]
+    },
+    "PlusleGod": {
+      "characters": [
+        { "character": "Sephiroth", "color": "Default", "said_as": "sephoroth", "updated": "2026-12-14" }
+      ]
+    }
+  }
+}

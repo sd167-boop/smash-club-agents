@@ -1,0 +1,14 @@
+{
+  "_about": "Copy to data/discord-servers.json (git-ignored) and fill in. One entry per server we advertise in (not Rice's own). channel_url = open the promo channel in Discord in a browser and copy the address bar.",
+  "servers": [
+    {
+      "name": "Example Houston Smash",
+      "channel_name": "#tournament-promo",
+      "channel_url": "https://discord.com/channels/000000000000000000/000000000000000000",
+      "active": true,
+      "rules": "e.g. one post per event per week, no @ pings, start.gg link required",
+      "waves": ["2w", "5d", "1d"],
+      "notes": ""
+    }
+  ]
+}

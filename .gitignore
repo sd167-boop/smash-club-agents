@@ -8,3 +8,6 @@ output/
 assets/
 
 __pycache__/
+
+# Other communities' Discord server/channel IDs: kept local (see data/discord-servers.example.json)
+data/discord-servers.json
