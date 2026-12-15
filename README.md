@@ -4,6 +4,8 @@ AI agent skills that automate the busywork of running **Best of the Nest**, Rice
 monthly Super Smash Bros. Ultimate tournament. Built with [Claude Code](https://claude.com/claude-code)
 skills, Python, and the start.gg GraphQL API.
 
+![Best of the Nest #4 Top 8 graphic made by the top8-graphic skill](docs/botn-4-top8.png)
+
 Running a monthly campus tournament means the same chores every time: picking a date that
 doesn't clash with other Houston events, building the start.gg page, making the results
 graphic and posting to Instagram. This project turns each chore into a skill that an AI agent can
