@@ -1,0 +1,10 @@
+# Secrets
+.env
+
+# Generated files (graphics, page drafts)
+output/
+
+# Third-party / club images: kept local only
+assets/
+
+__pycache__/

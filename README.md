@@ -1,0 +1,44 @@
+# Smash Club Agents
+
+AI agent skills that automate the busywork of running **Best of the Nest**, Rice University's
+monthly Super Smash Bros. Ultimate tournament. Built with [Claude Code](https://claude.com/claude-code)
+skills, Python, and the start.gg GraphQL API.
+
+Running a monthly campus tournament means the same chores every time: picking a date that
+doesn't clash with other Houston events, building the start.gg page, making the results
+graphic and posting to Instagram. This project turns each chore into a skill that an AI agent can
+run on request, with a human approving anything public.
+
+## Skills
+
+| Skill | What it does | How |
+|---|---|---|
+| [`conflict-checker`](.claude/skills/conflict-checker/SKILL.md) | Scans a month for Ultimate tournaments within 25 miles of Rice, plus big (150+ entrant) Texas events, and recommends the clearest Saturday | start.gg GraphQL API ([`scripts/startgg_conflicts.py`](scripts/startgg_conflicts.py)) |
+| [`top8-graphic`](.claude/skills/top8-graphic/SKILL.md) | Turns a finished bracket into a branded Top 8 graphic, checks for missing character data, and asks instead of guessing | Browser automation on [Top8er](https://www.top8er.com) |
+| [`tournament-page`](.claude/skills/tournament-page/SKILL.md) | Builds the next tournament's start.gg page from a template: clones the last event, updates dates, fees and registration, and rewrites the page text. It stops before publishing. | Browser automation on start.gg + [page template](.claude/skills/tournament-page/page-template.md) |
+
+Shared club settings (branding, venue, schedule, house rules) live in [`club-profile.md`](club-profile.md),
+so every skill produces output that matches the club.
+
+## Design choices
+
+- **Human in the loop:** anything public (creating a tournament, publishing, posting) waits for approval.
+- **Never guess player data:** missing characters or placements are flagged and asked about.
+- **No secrets in the repo:** the start.gg API token is read from a local, git-ignored `.env`.
+- **Handles real-world quirks:** recurring weeklies that haven't posted their start.gg page yet are
+  inferred from the last 8 weeks of history. Central Time is computed without extra dependencies.
+
+## Setup
+
+1. Install [Claude Code](https://claude.com/claude-code) and Python 3.
+2. Create a start.gg API token at https://start.gg/admin/profile/developer and put it in `.env`:
+   ```
+   STARTGG_TOKEN=your-token-here
+   ```
+3. Open this folder in Claude Code and ask, for example, *"Which Saturdays in February are clear?"*
+   or *"Make the Top 8 graphic for Best of the Nest #4."*
+
+## Roadmap
+
+- `instagram-poster`: drafts captions in the club's voice and posts after approval
+- `club-manager` agent: runs the whole monthly cycle end to end
