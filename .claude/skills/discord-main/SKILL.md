@@ -33,5 +33,5 @@ make an exception this time.
    - **Format:** Bo3, Bo5 from Top 8; DQ 10 min after your set is called
    - **Last time:** previous Best of the Nest's winner and entrant count, and the Top 8 graphic
      path if it exists (`output/graphics/best-of-the-nest-<N-1>-top8.png`)
-   - **Suggested post dates:** 2 weeks, 5 days and 1 day before, matching `discord-promo`
-4. Show the facts in chat and give the file path. Offer `discord-promo` for the other servers.
+   - **Suggested post dates:** 2 weeks, 5 days and 1 day before
+4. Show the facts in chat and give the file path.

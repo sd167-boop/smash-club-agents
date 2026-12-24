@@ -9,5 +9,5 @@ assets/
 
 __pycache__/
 
-# Other communities' Discord server/channel IDs: kept local (see data/discord-servers.example.json)
+# Other communities' Discord server/channel IDs: kept local
 data/discord-servers.json
