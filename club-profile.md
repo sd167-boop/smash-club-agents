@@ -16,7 +16,8 @@ Shared settings every skill reads. Fill in what you know and leave the rest blan
   DQ 10 minutes after your set is called. Bring your own controller strongly preferred;
   a few are provided. Registration closes at 2:00 PM on the day.
 - Setups: always ask people to bring setups (Switch + Ultimate + monitor/TV + cables).
-- Announcements in Rice's own Discord are written by a person, usually 2 weeks, 5 days and 1 day before.
+- Discord promotion waves: 2 weeks, 5 days and 1 day before. Ads in other servers are written by
+  Claude; Rice's own announcements are written by a person.
 - Usual day/time: Saturdays, about once a month. Friendlies 1:00 PM, bracket 2:00–5:00 PM.
 - Games: Super Smash Bros Ultimate
 
