@@ -1,0 +1,374 @@
+{
+ "slug": "tournament/best-of-the-nest-3-2026-27-season/event/botn-singles",
+ "tournament": "Best of the Nest #3",
+ "event": "BOTN Singles",
+ "date": "2026-11-14",
+ "entrants": [
+  {
+   "tag": "patrick",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 1,
+   "placement": 1
+  },
+  {
+   "tag": "marco",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 2,
+   "placement": 3
+  },
+  {
+   "tag": "Drev",
+   "sponsor": "Rice",
+   "user_id": null,
+   "seed": 3,
+   "placement": 2
+  },
+  {
+   "tag": "team",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 4,
+   "placement": 4
+  },
+  {
+   "tag": "dantheman",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 5,
+   "placement": 17
+  },
+  {
+   "tag": "david",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 6,
+   "placement": 5
+  },
+  {
+   "tag": "Arrowhead",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 7,
+   "placement": 7
+  },
+  {
+   "tag": "tatachi",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 8,
+   "placement": 9
+  },
+  {
+   "tag": "Kaiser",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 9,
+   "placement": 13
+  },
+  {
+   "tag": "J dizzle",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 10,
+   "placement": 13
+  },
+  {
+   "tag": "Snoogle",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 11,
+   "placement": 5
+  },
+  {
+   "tag": "Cinnols",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 12,
+   "placement": 9
+  },
+  {
+   "tag": "xFollen",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 13,
+   "placement": 9
+  },
+  {
+   "tag": "wesmelons",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 14,
+   "placement": 13
+  },
+  {
+   "tag": "Kelpy",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 15,
+   "placement": 13
+  },
+  {
+   "tag": "Jack",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 16,
+   "placement": 9
+  },
+  {
+   "tag": "thesmashguy",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 17,
+   "placement": 17
+  },
+  {
+   "tag": "xchilsplash",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 18,
+   "placement": 7
+  }
+ ],
+ "sets": [
+  {
+   "winner": "Jack",
+   "loser": "thesmashguy",
+   "dq": false,
+   "score": "Jack 2 - thesmashguy 0",
+   "round": ""
+  },
+  {
+   "winner": "xchilsplash",
+   "loser": "Kelpy",
+   "dq": false,
+   "score": "xchilsplash 2 - Kelpy 1",
+   "round": ""
+  },
+  {
+   "winner": "patrick",
+   "loser": "Jack",
+   "dq": false,
+   "score": "patrick 2 - Jack 0",
+   "round": ""
+  },
+  {
+   "winner": "tatachi",
+   "loser": "Kaiser",
+   "dq": true,
+   "score": "DQ",
+   "round": ""
+  },
+  {
+   "winner": "team",
+   "loser": "xFollen",
+   "dq": false,
+   "score": "team 2 - xFollen 0",
+   "round": ""
+  },
+  {
+   "winner": "Cinnols",
+   "loser": "dantheman",
+   "dq": true,
+   "score": "DQ",
+   "round": ""
+  },
+  {
+   "winner": "marco",
+   "loser": "xchilsplash",
+   "dq": false,
+   "score": "marco 2 - xchilsplash 0",
+   "round": ""
+  },
+  {
+   "winner": "Arrowhead",
+   "loser": "J dizzle",
+   "dq": true,
+   "score": "DQ",
+   "round": ""
+  },
+  {
+   "winner": "Drev",
+   "loser": "wesmelons",
+   "dq": false,
+   "score": "Drev 2 - wesmelons 0",
+   "round": ""
+  },
+  {
+   "winner": "david",
+   "loser": "Snoogle",
+   "dq": false,
+   "score": "david 2 - Snoogle 0",
+   "round": ""
+  },
+  {
+   "winner": "patrick",
+   "loser": "tatachi",
+   "dq": true,
+   "score": "DQ",
+   "round": ""
+  },
+  {
+   "winner": "team",
+   "loser": "Cinnols",
+   "dq": false,
+   "score": "team 2 - Cinnols 0",
+   "round": ""
+  },
+  {
+   "winner": "marco",
+   "loser": "Arrowhead",
+   "dq": false,
+   "score": "marco 2 - Arrowhead 0",
+   "round": ""
+  },
+  {
+   "winner": "Drev",
+   "loser": "david",
+   "dq": false,
+   "score": "Drev 2 - david 0",
+   "round": ""
+  },
+  {
+   "winner": "patrick",
+   "loser": "team",
+   "dq": false,
+   "score": "patrick 3 - team 0",
+   "round": ""
+  },
+  {
+   "winner": "Drev",
+   "loser": "marco",
+   "dq": false,
+   "score": "Drev 3 - marco 1",
+   "round": ""
+  },
+  {
+   "winner": "patrick",
+   "loser": "Drev",
+   "dq": false,
+   "score": "patrick 3 - Drev 1",
+   "round": ""
+  },
+  {
+   "winner": "patrick",
+   "loser": "Drev",
+   "dq": false,
+   "score": "patrick 3 - Drev 1",
+   "round": ""
+  },
+  {
+   "winner": "Snoogle",
+   "loser": "thesmashguy",
+   "dq": true,
+   "score": "DQ",
+   "round": ""
+  },
+  {
+   "winner": "Kelpy",
+   "loser": "dantheman",
+   "dq": true,
+   "score": "DQ",
+   "round": ""
+  },
+  {
+   "winner": "Snoogle",
+   "loser": "wesmelons",
+   "dq": false,
+   "score": "Snoogle 2 - wesmelons 0",
+   "round": ""
+  },
+  {
+   "winner": "xchilsplash",
+   "loser": "J dizzle",
+   "dq": true,
+   "score": "DQ",
+   "round": ""
+  },
+  {
+   "winner": "xFollen",
+   "loser": "Kelpy",
+   "dq": false,
+   "score": "xFollen 2 - Kelpy 0",
+   "round": ""
+  },
+  {
+   "winner": "Jack",
+   "loser": "Kaiser",
+   "dq": true,
+   "score": "DQ",
+   "round": ""
+  },
+  {
+   "winner": "Snoogle",
+   "loser": "Cinnols",
+   "dq": false,
+   "score": "Snoogle 2 - Cinnols 0",
+   "round": ""
+  },
+  {
+   "winner": "xchilsplash",
+   "loser": "tatachi",
+   "dq": true,
+   "score": "DQ",
+   "round": ""
+  },
+  {
+   "winner": "david",
+   "loser": "xFollen",
+   "dq": false,
+   "score": "david 2 - xFollen 0",
+   "round": ""
+  },
+  {
+   "winner": "Arrowhead",
+   "loser": "Jack",
+   "dq": false,
+   "score": "Arrowhead 2 - Jack 0",
+   "round": ""
+  },
+  {
+   "winner": "Snoogle",
+   "loser": "xchilsplash",
+   "dq": false,
+   "score": "Snoogle 3 - xchilsplash 0",
+   "round": ""
+  },
+  {
+   "winner": "david",
+   "loser": "Arrowhead",
+   "dq": false,
+   "score": "david 3 - Arrowhead 0",
+   "round": ""
+  },
+  {
+   "winner": "marco",
+   "loser": "Snoogle",
+   "dq": false,
+   "score": "marco 3 - Snoogle 1",
+   "round": ""
+  },
+  {
+   "winner": "team",
+   "loser": "david",
+   "dq": false,
+   "score": "team 3 - david 1",
+   "round": ""
+  },
+  {
+   "winner": "marco",
+   "loser": "team",
+   "dq": false,
+   "score": "marco 3 - team 1",
+   "round": ""
+  },
+  {
+   "winner": "Drev",
+   "loser": "marco",
+   "dq": false,
+   "score": "Drev 3 - marco 2",
+   "round": ""
+  }
+ ]
+}

@@ -20,6 +20,8 @@ run on request, with a human approving anything public.
 | [`tournament-page`](.claude/skills/tournament-page/SKILL.md) | Builds the next tournament's start.gg page from a template: clones the last event, updates dates, fees and registration, and rewrites the page text. It stops before publishing. | Browser automation on start.gg + [page template](.claude/skills/tournament-page/page-template.md) |
 | [`discord-main`](.claude/skills/discord-main/SKILL.md) | Gathers a start.gg-checked fact sheet for announcements in the club's own server. A person writes and posts the announcement. | start.gg API + club profile |
 | [`discord-promo`](.claude/skills/discord-promo/SKILL.md) | Writes and posts ads in other communities' promo channels in three waves (2 weeks, 5 days, 1 day out). It respects each server's rules, logs every post, and stops at any warning. | Browser automation on Discord |
+| [`power-ranking`](.claude/skills/power-ranking/SKILL.md) | Ranks everyone, and Rice players separately, from seeds, head-to-heads and placements. Asks who is Rice once and remembers. | start.gg GraphQL API ([`scripts/power_ranking.py`](scripts/power_ranking.py)) |
+| [`tournament-finder`](.claude/skills/tournament-finder/SKILL.md) | Suggests nearby events, regionals and majors that don't clash with our dates | start.gg GraphQL API ([`scripts/tournament_finder.py`](scripts/tournament_finder.py)) + web search |
 
 Player character alts (which color each regular plays) are saved in
 [`data/player-alts.json`](data/player-alts.json), so Top 8 graphics fill them in automatically.
@@ -32,6 +34,7 @@ so every skill produces output that matches the club.
 - **Human in the loop:** anything public (creating a tournament, publishing, posting) waits for approval.
 - **Never guess player data:** missing characters or placements are flagged and asked about.
 - **No secrets in the repo:** the start.gg API token is read from a local, git-ignored `.env`.
+  Who is a Rice student is also kept in a git-ignored file, `data/players.json`.
 - **Handles real-world quirks:** recurring weeklies that haven't posted their start.gg page yet are
   inferred from the last 8 weeks of history. Central Time is computed without extra dependencies.
 

@@ -1,0 +1,374 @@
+{
+ "slug": "tournament/best-of-the-nest-4-2026-27-season/event/botn-singles-5-entry",
+ "tournament": "Best of the Nest #4",
+ "event": "BOTN Singles",
+ "date": "2026-12-05",
+ "entrants": [
+  {
+   "tag": "Sub2ThePod",
+   "sponsor": "GR8",
+   "user_id": null,
+   "seed": 1,
+   "placement": 1
+  },
+  {
+   "tag": "burgerking2011",
+   "sponsor": "MODDED",
+   "user_id": null,
+   "seed": 2,
+   "placement": 7
+  },
+  {
+   "tag": "PenguinPower62",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 3,
+   "placement": 4
+  },
+  {
+   "tag": "Drev",
+   "sponsor": "Rice",
+   "user_id": null,
+   "seed": 4,
+   "placement": 7
+  },
+  {
+   "tag": "dickwater",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 5,
+   "placement": 2
+  },
+  {
+   "tag": "Jimbo",
+   "sponsor": "UH",
+   "user_id": null,
+   "seed": 6,
+   "placement": 5
+  },
+  {
+   "tag": "Team",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 7,
+   "placement": 3
+  },
+  {
+   "tag": "PlusleGod",
+   "sponsor": "TB",
+   "user_id": null,
+   "seed": 8,
+   "placement": 5
+  },
+  {
+   "tag": "Kelpy",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 9,
+   "placement": 13
+  },
+  {
+   "tag": "xChillSplash",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 10,
+   "placement": 13
+  },
+  {
+   "tag": "fishlord",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 11,
+   "placement": 9
+  },
+  {
+   "tag": "Dreiyfus",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 12,
+   "placement": 13
+  },
+  {
+   "tag": "Arrowhead",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 13,
+   "placement": 9
+  },
+  {
+   "tag": "yush",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 14,
+   "placement": 13
+  },
+  {
+   "tag": "FERNNN",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 15,
+   "placement": 9
+  },
+  {
+   "tag": "likeoowee",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 16,
+   "placement": 9
+  },
+  {
+   "tag": "Kaiser",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 17,
+   "placement": 17
+  },
+  {
+   "tag": "Royce",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 18,
+   "placement": 17
+  }
+ ],
+ "sets": [
+  {
+   "winner": "likeoowee",
+   "loser": "Kaiser",
+   "dq": true,
+   "score": "DQ",
+   "round": ""
+  },
+  {
+   "winner": "FERNNN",
+   "loser": "Royce",
+   "dq": false,
+   "score": "FERNNN 2 - Royce 0",
+   "round": ""
+  },
+  {
+   "winner": "Sub2ThePod",
+   "loser": "likeoowee",
+   "dq": false,
+   "score": "Sub2ThePod 2 - likeoowee 0",
+   "round": ""
+  },
+  {
+   "winner": "PlusleGod",
+   "loser": "Kelpy",
+   "dq": true,
+   "score": "DQ",
+   "round": ""
+  },
+  {
+   "winner": "Drev",
+   "loser": "Arrowhead",
+   "dq": false,
+   "score": "Drev 2 - Arrowhead 0",
+   "round": ""
+  },
+  {
+   "winner": "dickwater",
+   "loser": "Dreiyfus",
+   "dq": true,
+   "score": "DQ",
+   "round": ""
+  },
+  {
+   "winner": "burgerking2011",
+   "loser": "FERNNN",
+   "dq": false,
+   "score": "burgerking2011 2 - FERNNN 0",
+   "round": ""
+  },
+  {
+   "winner": "Team",
+   "loser": "xChillSplash",
+   "dq": false,
+   "score": "Team 2 - xChillSplash 0",
+   "round": ""
+  },
+  {
+   "winner": "PenguinPower62",
+   "loser": "yush",
+   "dq": false,
+   "score": "PenguinPower62 2 - yush 0",
+   "round": ""
+  },
+  {
+   "winner": "Jimbo",
+   "loser": "fishlord",
+   "dq": false,
+   "score": "Jimbo 2 - fishlord 0",
+   "round": ""
+  },
+  {
+   "winner": "Sub2ThePod",
+   "loser": "PlusleGod",
+   "dq": false,
+   "score": "Sub2ThePod 2 - PlusleGod 1",
+   "round": ""
+  },
+  {
+   "winner": "dickwater",
+   "loser": "Drev",
+   "dq": false,
+   "score": "dickwater 2 - Drev 0",
+   "round": ""
+  },
+  {
+   "winner": "Team",
+   "loser": "burgerking2011",
+   "dq": false,
+   "score": "Team 2 - burgerking2011 0",
+   "round": ""
+  },
+  {
+   "winner": "PenguinPower62",
+   "loser": "Jimbo",
+   "dq": false,
+   "score": "PenguinPower62 2 - Jimbo 0",
+   "round": ""
+  },
+  {
+   "winner": "Sub2ThePod",
+   "loser": "dickwater",
+   "dq": false,
+   "score": "Sub2ThePod 3 - dickwater 0",
+   "round": ""
+  },
+  {
+   "winner": "Team",
+   "loser": "PenguinPower62",
+   "dq": false,
+   "score": "Team 3 - PenguinPower62 0",
+   "round": ""
+  },
+  {
+   "winner": "Sub2ThePod",
+   "loser": "Team",
+   "dq": false,
+   "score": "Sub2ThePod 3 - Team 0",
+   "round": ""
+  },
+  {
+   "winner": "Sub2ThePod",
+   "loser": "dickwater",
+   "dq": false,
+   "score": "Sub2ThePod 3 - dickwater 1",
+   "round": ""
+  },
+  {
+   "winner": "fishlord",
+   "loser": "Kaiser",
+   "dq": true,
+   "score": "DQ",
+   "round": ""
+  },
+  {
+   "winner": "Dreiyfus",
+   "loser": "Royce",
+   "dq": true,
+   "score": "DQ",
+   "round": ""
+  },
+  {
+   "winner": "fishlord",
+   "loser": "yush",
+   "dq": false,
+   "score": "fishlord 2 - yush 1",
+   "round": ""
+  },
+  {
+   "winner": "FERNNN",
+   "loser": "xChillSplash",
+   "dq": false,
+   "score": "FERNNN 2 - xChillSplash 0",
+   "round": ""
+  },
+  {
+   "winner": "Arrowhead",
+   "loser": "Dreiyfus",
+   "dq": false,
+   "score": "Arrowhead 2 - Dreiyfus 0",
+   "round": ""
+  },
+  {
+   "winner": "likeoowee",
+   "loser": "Kelpy",
+   "dq": true,
+   "score": "DQ",
+   "round": ""
+  },
+  {
+   "winner": "Drev",
+   "loser": "fishlord",
+   "dq": false,
+   "score": "Drev 2 - fishlord 0",
+   "round": ""
+  },
+  {
+   "winner": "PlusleGod",
+   "loser": "FERNNN",
+   "dq": false,
+   "score": "PlusleGod 2 - FERNNN 0",
+   "round": ""
+  },
+  {
+   "winner": "Jimbo",
+   "loser": "Arrowhead",
+   "dq": false,
+   "score": "Jimbo 2 - Arrowhead 1",
+   "round": ""
+  },
+  {
+   "winner": "burgerking2011",
+   "loser": "likeoowee",
+   "dq": false,
+   "score": "burgerking2011 2 - likeoowee 0",
+   "round": ""
+  },
+  {
+   "winner": "PlusleGod",
+   "loser": "Drev",
+   "dq": false,
+   "score": "PlusleGod 3 - Drev 1",
+   "round": ""
+  },
+  {
+   "winner": "Jimbo",
+   "loser": "burgerking2011",
+   "dq": false,
+   "score": "Jimbo 3 - burgerking2011 2",
+   "round": ""
+  },
+  {
+   "winner": "PenguinPower62",
+   "loser": "PlusleGod",
+   "dq": false,
+   "score": "PenguinPower62 3 - PlusleGod 1",
+   "round": ""
+  },
+  {
+   "winner": "dickwater",
+   "loser": "Jimbo",
+   "dq": false,
+   "score": "dickwater 3 - Jimbo 0",
+   "round": ""
+  },
+  {
+   "winner": "dickwater",
+   "loser": "PenguinPower62",
+   "dq": false,
+   "score": "dickwater 3 - PenguinPower62 1",
+   "round": ""
+  },
+  {
+   "winner": "dickwater",
+   "loser": "Team",
+   "dq": false,
+   "score": "dickwater 3 - Team 0",
+   "round": ""
+  }
+ ]
+}

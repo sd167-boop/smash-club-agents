@@ -1,0 +1,437 @@
+{
+ "slug": "tournament/best-of-the-nest-2-2026-27-season/event/botn-singles",
+ "tournament": "Best of the Nest #2",
+ "event": "BOTN Singles",
+ "date": "2026-10-17",
+ "entrants": [
+  {
+   "tag": "Sub2ThePod",
+   "sponsor": "GR8",
+   "user_id": null,
+   "seed": 1,
+   "placement": 1
+  },
+  {
+   "tag": "PenguinPower62",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 2,
+   "placement": 2
+  },
+  {
+   "tag": "Infinity",
+   "sponsor": "UH | CNDRS",
+   "user_id": null,
+   "seed": 3,
+   "placement": 3
+  },
+  {
+   "tag": "Jimbo",
+   "sponsor": "UH",
+   "user_id": null,
+   "seed": 4,
+   "placement": 5
+  },
+  {
+   "tag": "Drev",
+   "sponsor": "Rice",
+   "user_id": null,
+   "seed": 5,
+   "placement": 4
+  },
+  {
+   "tag": "tatachi",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 6,
+   "placement": 17
+  },
+  {
+   "tag": "dantheman",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 7,
+   "placement": 5
+  },
+  {
+   "tag": "Broc Lee",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 8,
+   "placement": 7
+  },
+  {
+   "tag": "PlusleGod",
+   "sponsor": "TB",
+   "user_id": null,
+   "seed": 9,
+   "placement": 13
+  },
+  {
+   "tag": "Chucky",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 10,
+   "placement": 17
+  },
+  {
+   "tag": "david",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 11,
+   "placement": 7
+  },
+  {
+   "tag": "LuxeThunder",
+   "sponsor": "UH",
+   "user_id": null,
+   "seed": 12,
+   "placement": 13
+  },
+  {
+   "tag": "pkf",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 13,
+   "placement": 9
+  },
+  {
+   "tag": "S U G G S",
+   "sponsor": "KL",
+   "user_id": null,
+   "seed": 14,
+   "placement": 13
+  },
+  {
+   "tag": "Pikazoo",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 15,
+   "placement": 9
+  },
+  {
+   "tag": "tugu",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 16,
+   "placement": 9
+  },
+  {
+   "tag": "Arrowhead",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 17,
+   "placement": 9
+  },
+  {
+   "tag": "J mack",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 18,
+   "placement": 17
+  },
+  {
+   "tag": "linkcapit",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 19,
+   "placement": 17
+  },
+  {
+   "tag": "BRCBOSS",
+   "sponsor": "Jabba",
+   "user_id": null,
+   "seed": 20,
+   "placement": 13
+  },
+  {
+   "tag": "steven",
+   "sponsor": "",
+   "user_id": null,
+   "seed": 21,
+   "placement": 17
+  }
+ ],
+ "sets": [
+  {
+   "winner": "Arrowhead",
+   "loser": "tugu",
+   "dq": false,
+   "score": "Arrowhead 2 - tugu 0",
+   "round": ""
+  },
+  {
+   "winner": "pkf",
+   "loser": "BRCBOSS",
+   "dq": false,
+   "score": "pkf 2 - BRCBOSS 0",
+   "round": ""
+  },
+  {
+   "winner": "LuxeThunder",
+   "loser": "steven",
+   "dq": true,
+   "score": "DQ",
+   "round": ""
+  },
+  {
+   "winner": "Pikazoo",
+   "loser": "J mack",
+   "dq": true,
+   "score": "DQ",
+   "round": ""
+  },
+  {
+   "winner": "S U G G S",
+   "loser": "linkcapit",
+   "dq": true,
+   "score": "DQ",
+   "round": ""
+  },
+  {
+   "winner": "Sub2ThePod",
+   "loser": "Arrowhead",
+   "dq": false,
+   "score": "Sub2ThePod 2 - Arrowhead 0",
+   "round": ""
+  },
+  {
+   "winner": "Broc Lee",
+   "loser": "PlusleGod",
+   "dq": true,
+   "score": "DQ",
+   "round": ""
+  },
+  {
+   "winner": "Jimbo",
+   "loser": "pkf",
+   "dq": false,
+   "score": "Jimbo 2 - pkf 0",
+   "round": ""
+  },
+  {
+   "winner": "Drev",
+   "loser": "LuxeThunder",
+   "dq": false,
+   "score": "Drev 2 - LuxeThunder 0",
+   "round": ""
+  },
+  {
+   "winner": "PenguinPower62",
+   "loser": "Pikazoo",
+   "dq": false,
+   "score": "PenguinPower62 2 - Pikazoo 0",
+   "round": ""
+  },
+  {
+   "winner": "dantheman",
+   "loser": "Chucky",
+   "dq": true,
+   "score": "DQ",
+   "round": ""
+  },
+  {
+   "winner": "Infinity",
+   "loser": "S U G G S",
+   "dq": false,
+   "score": "Infinity 2 - S U G G S 1",
+   "round": ""
+  },
+  {
+   "winner": "david",
+   "loser": "tatachi",
+   "dq": true,
+   "score": "DQ",
+   "round": ""
+  },
+  {
+   "winner": "Sub2ThePod",
+   "loser": "Broc Lee",
+   "dq": false,
+   "score": "Sub2ThePod 2 - Broc Lee 0",
+   "round": ""
+  },
+  {
+   "winner": "Drev",
+   "loser": "Jimbo",
+   "dq": false,
+   "score": "Drev 2 - Jimbo 1",
+   "round": ""
+  },
+  {
+   "winner": "PenguinPower62",
+   "loser": "dantheman",
+   "dq": false,
+   "score": "PenguinPower62 2 - dantheman 0",
+   "round": ""
+  },
+  {
+   "winner": "Infinity",
+   "loser": "david",
+   "dq": false,
+   "score": "Infinity 2 - david 0",
+   "round": ""
+  },
+  {
+   "winner": "Sub2ThePod",
+   "loser": "Drev",
+   "dq": false,
+   "score": "Sub2ThePod 3 - Drev 0",
+   "round": ""
+  },
+  {
+   "winner": "Infinity",
+   "loser": "PenguinPower62",
+   "dq": false,
+   "score": "Infinity 3 - PenguinPower62 1",
+   "round": ""
+  },
+  {
+   "winner": "Sub2ThePod",
+   "loser": "Infinity",
+   "dq": false,
+   "score": "Sub2ThePod 3 - Infinity 1",
+   "round": ""
+  },
+  {
+   "winner": "Sub2ThePod",
+   "loser": "PenguinPower62",
+   "dq": false,
+   "score": "Sub2ThePod 3 - PenguinPower62 1",
+   "round": ""
+  },
+  {
+   "winner": "tugu",
+   "loser": "tatachi",
+   "dq": true,
+   "score": "DQ",
+   "round": ""
+  },
+  {
+   "winner": "BRCBOSS",
+   "loser": "Chucky",
+   "dq": true,
+   "score": "DQ",
+   "round": ""
+  },
+  {
+   "winner": "Pikazoo",
+   "loser": "steven",
+   "dq": true,
+   "score": "DQ",
+   "round": ""
+  },
+  {
+   "winner": "LuxeThunder",
+   "loser": "J mack",
+   "dq": true,
+   "score": "DQ",
+   "round": ""
+  },
+  {
+   "winner": "PlusleGod",
+   "loser": "linkcapit",
+   "dq": true,
+   "score": "DQ",
+   "round": ""
+  },
+  {
+   "winner": "tugu",
+   "loser": "S U G G S",
+   "dq": false,
+   "score": "tugu 2 - S U G G S 1",
+   "round": ""
+  },
+  {
+   "winner": "Pikazoo",
+   "loser": "BRCBOSS",
+   "dq": false,
+   "score": "Pikazoo 2 - BRCBOSS 0",
+   "round": ""
+  },
+  {
+   "winner": "pkf",
+   "loser": "LuxeThunder",
+   "dq": false,
+   "score": "pkf 2 - LuxeThunder 1",
+   "round": ""
+  },
+  {
+   "winner": "Arrowhead",
+   "loser": "PlusleGod",
+   "dq": true,
+   "score": "DQ",
+   "round": ""
+  },
+  {
+   "winner": "Jimbo",
+   "loser": "tugu",
+   "dq": false,
+   "score": "Jimbo 2 - tugu 0",
+   "round": ""
+  },
+  {
+   "winner": "Broc Lee",
+   "loser": "Pikazoo",
+   "dq": false,
+   "score": "Broc Lee 2 - Pikazoo 1",
+   "round": ""
+  },
+  {
+   "winner": "david",
+   "loser": "pkf",
+   "dq": false,
+   "score": "david 2 - pkf 1",
+   "round": ""
+  },
+  {
+   "winner": "dantheman",
+   "loser": "Arrowhead",
+   "dq": false,
+   "score": "dantheman 2 - Arrowhead 1",
+   "round": ""
+  },
+  {
+   "winner": "Jimbo",
+   "loser": "Broc Lee",
+   "dq": false,
+   "score": "Jimbo 3 - Broc Lee 0",
+   "round": ""
+  },
+  {
+   "winner": "dantheman",
+   "loser": "david",
+   "dq": false,
+   "score": "dantheman 3 - david 1",
+   "round": ""
+  },
+  {
+   "winner": "PenguinPower62",
+   "loser": "Jimbo",
+   "dq": false,
+   "score": "PenguinPower62 3 - Jimbo 2",
+   "round": ""
+  },
+  {
+   "winner": "Drev",
+   "loser": "dantheman",
+   "dq": false,
+   "score": "Drev 3 - dantheman 2",
+   "round": ""
+  },
+  {
+   "winner": "PenguinPower62",
+   "loser": "Drev",
+   "dq": false,
+   "score": "PenguinPower62 3 - Drev 0",
+   "round": ""
+  },
+  {
+   "winner": "PenguinPower62",
+   "loser": "Infinity",
+   "dq": false,
+   "score": "PenguinPower62 3 - Infinity 0",
+   "round": ""
+  }
+ ]
+}
