@@ -11,3 +11,6 @@ __pycache__/
 
 # Other communities' Discord server/channel IDs: kept local (see data/discord-servers.example.json)
 data/discord-servers.json
+
+# Who is and isn't a Rice student: kept local (see data/players.example.json)
+data/players.json

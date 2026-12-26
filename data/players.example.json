@@ -1,0 +1,7 @@
+{
+  "players": {
+    "ExamplePlayer": { "rice": true, "updated": "2026-12-26" },
+    "ExampleVisitor": { "rice": false, "updated": "2026-12-26" }
+  },
+  "aliases": { "exampleplyer": "ExamplePlayer" }
+}

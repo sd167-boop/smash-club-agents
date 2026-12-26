@@ -1,0 +1,9 @@
+{
+  "_about": "Our own tournament dates. tournament-finder leaves these days free. Update it whenever a date is set or moved.",
+  "tournaments": [
+    { "name": "Best of the Nest #5", "date": "2027-01-16" },
+    { "name": "Best of the Nest #6", "date": "2027-02-13" },
+    { "name": "Best of the Nest #7", "date": "2027-03-27" },
+    { "name": "Best of the Nest #8: Beer Bike Alumni Edition", "date": "2027-04-10" }
+  ]
+}
